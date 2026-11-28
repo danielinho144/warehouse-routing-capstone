@@ -1,0 +1,24 @@
+Progress: tick 100/5000 | Completed orders: 0/20
+Progress: tick 200/5000 | Completed orders: 1/20
+Progress: tick 300/5000 | Completed orders: 4/20
+Progress: tick 400/5000 | Completed orders: 7/20
+Progress: tick 500/5000 | Completed orders: 11/20
+Progress: tick 600/5000 | Completed orders: 15/20
+Progress: tick 700/5000 | Completed orders: 19/20
+Ticks: 702
+Completed orders: 20
+Unfinished orders: 0
+Active orders: 0
+Throughput: 0.02849 orders/tick
+Run finished: true
+All orders completed: true
+Agent 0: (5, 164)
+Agent 1: (5, 5)
+Agent 2: (5, 4)
+Agent 3: (5, 6)
+Agent 4: (7, 5)
+Agent 5: (74, 5)
+Agent 6: (74, 163)
+Agent 7: (74, 6)
+Agent 8: (74, 164)
+Agent 9: (74, 4)

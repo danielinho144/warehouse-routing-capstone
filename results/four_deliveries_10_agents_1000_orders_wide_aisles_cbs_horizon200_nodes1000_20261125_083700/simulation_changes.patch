@@ -1,0 +1,13 @@
+diff --git a/src/simulation.cpp b/src/simulation.cpp
+index 75198f8..c948d3b 100644
+--- a/src/simulation.cpp
++++ b/src/simulation.cpp
+@@ -536,7 +536,7 @@ namespace warehouse_routing {
+                 return;
+             }
+ 
+-            const int maxTick = 150;
++            const int maxTick = 200;
+             const int maxExpandedNodes = 1000;
+             if (!tryPlanCBSRoutes(taskGoals, maxTick, maxExpandedNodes)) {
+                 throw std::runtime_error("CBS could not find routes within the search limits");

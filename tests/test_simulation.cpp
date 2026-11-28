@@ -464,7 +464,7 @@ TEST(SimulationTest, CBSStepThrowsWhenPickupExceedsMaxTick) {
     reference.agents = {Agent(0, Position{1, 1}, 5)};
     reference.orders = {Order(0, {{"SKU_A", 1}}, Position{1, 2})};
     reference.inventory = {
-        InventoryCell("SKU_A", 1, Position{0, 152}, Position{1, 152})
+        InventoryCell("SKU_A", 1, Position{0, 202}, Position{1, 202})
     };
     Simulation sim(reference, PlannerType::CBS);
 

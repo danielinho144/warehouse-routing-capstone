@@ -1,0 +1,37 @@
+Progress: tick 100/15000 | Completed orders: 0/50
+Progress: tick 200/15000 | Completed orders: 0/50
+Progress: tick 300/15000 | Completed orders: 3/50
+Progress: tick 400/15000 | Completed orders: 5/50
+Progress: tick 500/15000 | Completed orders: 6/50
+Progress: tick 600/15000 | Completed orders: 9/50
+Progress: tick 700/15000 | Completed orders: 11/50
+Progress: tick 800/15000 | Completed orders: 13/50
+Progress: tick 900/15000 | Completed orders: 16/50
+Progress: tick 1000/15000 | Completed orders: 17/50
+Progress: tick 1100/15000 | Completed orders: 21/50
+Progress: tick 1200/15000 | Completed orders: 24/50
+Progress: tick 1300/15000 | Completed orders: 25/50
+Progress: tick 1400/15000 | Completed orders: 26/50
+Progress: tick 1500/15000 | Completed orders: 27/50
+Progress: tick 1600/15000 | Completed orders: 29/50
+Progress: tick 1700/15000 | Completed orders: 32/50
+Progress: tick 1800/15000 | Completed orders: 33/50
+Progress: tick 1900/15000 | Completed orders: 37/50
+Progress: tick 2000/15000 | Completed orders: 40/50
+Progress: tick 2100/15000 | Completed orders: 43/50
+Progress: tick 2200/15000 | Completed orders: 46/50
+Ticks: 2293
+Completed orders: 50
+Unfinished orders: 0
+Active orders: 0
+Throughput: 0.0218055 orders/tick
+Run finished: true
+All orders completed: true
+Agent 0: (76, 5)
+Agent 1: (74, 5)
+Agent 2: (75, 164)
+Agent 3: (7, 164)
+Agent 4: (7, 5)
+Agent 5: (6, 5)
+Agent 6: (5, 164)
+Agent 7: (76, 164)
