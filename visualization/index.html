@@ -1,7 +1,18 @@
+<meta charset="utf-8">
+
 <input type="file" accept=".json" id="replayFile">
 
 <canvas id="warehouseMap"></canvas>
 <script src="replay.js" defer></script>
 
 <button type="button" id="playPause">Play</button>
+<label for="playbackSpeed">Speed</label>
+<select id="playbackSpeed">
+    <option value="1">1x</option>
+    <option value="2">2x</option>
+    <option value="5">5x</option>
+</select>
 <button type="button" id="nextTick">Next Tick</button><span id="tickLabel"></span>
+<p id="plannerLabel"></p>
+<p id="completedLabel"></p>
+<p><span style="color: blue">Blue agents</span> &middot; <span style="color: green">Green pickup cells</span> &middot; <span style="color: #c44f00">Orange delivery cells</span></p>
