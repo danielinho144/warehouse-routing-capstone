@@ -1,6 +1,6 @@
 # CBS Design
 
-As of November 8, 2026, CBS is connected to the warehouse simulation. All 284 tests passed.
+CBS is integrated into the warehouse simulation. The current test suite has 289 tests.
 
 ## Purpose
 
@@ -139,8 +139,13 @@ The sketches are in [Hand-Worked Examples.pdf](<Hand-Worked Examples.pdf>).
 
 - Week 9 runs use a 150-tick planning horizon per agent and up to 200 high-level CBS expansions per attempt. Each new plan starts at planning tick 0. The simulation run limit is 5,000 ticks.
 - If the first search hits the expansion limit and a backup step-aside goal is available, the simulation can retry once with that goal. If planning still fails, the step throws a search-limit error.
-- The search-limit test puts a pickup 151 moves away. The first step raises the error before the agent moves.
+- The current simulator uses a 200-tick planning horizon and a 1,000-node expansion limit per CBS attempt. The run tick limit is supplied separately on the command line. Historical results record the limits used for each run.
+- The search-limit test puts a pickup 201 moves away. The first step raises the error before the agent moves.
 
 ## Week 9 Comparison
 
 Both planners ran the same five 20-order workloads on one build. The results include finished runs, baseline runs that reached the tick limit, and the 10-agent CBS search failure. [Week 9 comparison and failure trace summary](../results/week9/README.md)
+
+## Week 10 Comparison
+
+The four-delivery results cover the narrow and wide layouts, the 100-agent stress test, and the 10-agent, 1,000-order workload. In the latter workload, the original 150-tick horizon could not cover a 159-move delivery leg. The rerun with a 200-tick horizon completed all 1,000 orders in 42,609 ticks. [Four-delivery results](../results/four_deliveries/README.md)

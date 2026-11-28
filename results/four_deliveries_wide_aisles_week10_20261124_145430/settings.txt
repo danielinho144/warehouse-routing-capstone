@@ -1,0 +1,4 @@
+Revision: e72cbf9fd40fdcb1ea718e829148b34d37091e80
+Simulation limit: 5000 ticks
+CBS planning horizon: 150 ticks
+CBS expansion limit: 1000 nodes

@@ -1,0 +1,5 @@
+Progress: tick 100/60000 | Completed orders: 0/1000
+Progress: tick 200/60000 | Completed orders: 0/1000
+Progress: tick 300/60000 | Completed orders: 1/1000
+Progress: tick 400/60000 | Completed orders: 4/1000
+Error: CBS could not find routes within the search limits
