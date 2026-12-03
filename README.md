@@ -1,6 +1,8 @@
 # warehouse-routing-capstone
 Wayfare compares independent A* with reactive conflict handling and Conflict-Based Search (CBS) on the same warehouse orders.
 
+Visit the [Senior Capstone page](https://cs1.txwes.edu/~dlopez7/projects/seniorCapstone/) for the project overview, results charts, and interactive replay demos.
+
 ## Documentation
 
 - [Four-delivery and Week 10 wide-aisle results](results/four_deliveries/README.md)

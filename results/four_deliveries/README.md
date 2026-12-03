@@ -85,6 +85,12 @@ Both planners finished all 20 orders at every agent count from 2 through 10. Bas
 | 8 | [Baseline](../../demo/wide_aisles_8_agents_20_orders_baseline.json) | [CBS](../../demo/wide_aisles_8_agents_20_orders_cbs.json) |
 | 10 | [Baseline](../../demo/wide_aisles_10_agents_20_orders_baseline.json) | [CBS](../../demo/wide_aisles_10_agents_20_orders_cbs.json) |
 
+## Wide aisles with 50 orders and distributed pickups
+
+![Simulation ticks to finish 50 orders for baseline and CBS at 2, 4, 8, and 10 agents](../wide_aisles_50_orders_distributed_pickups_20261126_153532/finish_ticks.png)
+
+Both planners finished all 50 orders at every agent count. Baseline took fewer simulation ticks in each run.
+
 ## 10 agents and 1,000 orders on the wide-aisle map
 
 Both planners used the same multi-item workload, four delivery cells, and a 60,000-tick run limit. The CBS rerun raised the planning horizon from 150 to 200 ticks and kept the expansion limit at 1,000 nodes.
@@ -94,6 +100,10 @@ Both planners used the same multi-item workload, four delivery cells, and a 60,0
 | Baseline | — | 462/1,000 | 60,000 | 0.00770 | [3:04:45.89](Baseline_10Agent_1000Order.png) | Tick limit |
 | CBS | 150 | 4/1,000 at failure | 427 at failure | — | — | Planning horizon |
 | CBS | 200 | 1,000/1,000 | 42,609 | 0.02347 | [4:13:31.08](CBS_10Agent_1000Order.png) | Finished |
+
+![Completed orders in the 1,000-order run for baseline and CBS with a 200-tick planning horizon](wide_aisles_1000_order_completion.png)
+
+Baseline finished 462 orders before reaching the 60,000-tick limit. CBS finished all 1,000 in 42,609 ticks with a 200-tick planning horizon.
 
 CPU times come from Activity Monitor and measure processor time used by each run. The runs completed different amounts of work, so the totals describe each run as recorded.
 
